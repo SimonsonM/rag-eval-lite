@@ -1,0 +1,18 @@
+questions:
+  - id: returns
+    question: How long do customers have to return shoes?
+    expected_sources: [returns.md]
+    expected_facts: ["30 days"]
+  - id: shipping
+    question: How long does standard shipping take?
+    expected_sources: [shipping.md]
+    expected_facts: ["5 business days"]
+
+  - id: broken-sole
+    question: My sole came apart after six months. Is that covered?
+    expected_sources: [warranty.md]
+    expected_facts: ["one-year warranty"]
+  - id: late-return
+    question: Can I still send back shoes I got two months ago?
+    expected_sources: [returns.md]
+    expected_facts: ["30 days"]

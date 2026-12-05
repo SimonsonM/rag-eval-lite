@@ -1,0 +1,2 @@
+Check each sentence of the answer against the retrieved text. Mark supported true only when the retrieved text states the sentence. Do not use outside knowledge. Return only JSON in this form: {"sentences": [{"text": "answer sentence", "supported": true, "source": "retrieved source id"}]}. Use null for source when unsupported. Include every answer sentence in order.
+
